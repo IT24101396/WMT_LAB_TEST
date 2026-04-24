@@ -42,6 +42,14 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         onChange={handleChange}
         required
       />
+      <label>Serial Number</label>
+      <input
+        type="number"
+        name="serial_number"
+        value={formData.price}
+        onChange={handleChange}
+        required
+      />
 
       <label>Description</label>
       <textarea
